@@ -1,0 +1,4 @@
+apify-client>=2.0,<3
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
